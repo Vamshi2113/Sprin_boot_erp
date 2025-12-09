@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="api-gateway/src/main/java"/>
+	<classpathentry kind="src" path="api-gateway/src/test/java"/>
+	<classpathentry kind="src" path="attendance-service/src/main/java"/>
+	<classpathentry kind="src" path="attendance-service/src/test/java"/>
+	<classpathentry kind="src" path="auth-service/src/main/java"/>
+	<classpathentry kind="src" path="auth-service/src/test/java"/>
+	<classpathentry kind="src" path="config-service/src/main/java"/>
+	<classpathentry kind="src" path="config-service/src/test/java"/>
+	<classpathentry kind="src" path="discovery-service/src/main/java"/>
+	<classpathentry kind="src" path="discovery-service/src/test/java"/>
+	<classpathentry kind="src" path="employee-service/src/main/java"/>
+	<classpathentry kind="src" path="employee-service/src/test/java"/>
+	<classpathentry kind="src" path="payroll-service/src/main/java"/>
+	<classpathentry kind="src" path="payroll-service/src/test/java"/>
+	<classpathentry kind="src" path="project-service/src/main/java"/>
+	<classpathentry kind="src" path="project-service/src/test/java"/>
+	<classpathentry kind="src" path="supplier-service/src/main/java"/>
+	<classpathentry kind="src" path="supplier-service/src/test/java"/>
+	<classpathentry kind="lib" path="api-gateway/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="lib" path="attendance-service/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="lib" path="auth-service/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="lib" path="config-service/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="lib" path="discovery-service/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="lib" path="employee-service/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="lib" path="payroll-service/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="lib" path="project-service/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="lib" path="supplier-service/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="output" path="api-gateway/target/classes"/>
+</classpath>

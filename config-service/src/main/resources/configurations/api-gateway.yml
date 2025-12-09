@@ -1,0 +1,53 @@
+eureka:
+  client:
+    register-with-eureka: false
+
+server:
+  port: 8089
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      discovery:
+        locator:
+          enabled: true
+      routes:
+        - id: attendance-service
+          uri: http://localhost:8070
+          predicates:
+            - Path=/attendance/**
+        - id: auth-service
+          uri: http://localhost:8071
+          predicates:
+            - Path=/auth/**
+        - id: payroll-service
+          uri: http://localhost:8073
+          predicates:
+            - Path=/payroll/**
+        - id: project-service
+          uri: http://localhost:8074
+          predicates:
+            - Path=/project/**
+        - id: supplier-service
+          uri: http://localhost:8075
+          predicates:
+            - Path=/supplier/**
+        - id: employee-service
+          uri: http://localhost:8072
+          predicates:
+            - Path=/employee/**
+      default-filters:
+        - DedupeResponseHeader=Access-Control-Allow-Credentials Access-Control-Allow-Origin
+      globalcors:
+        corsConfigurations:
+          '[/**]':
+            allowedOriginPatterns: "*"
+            allowedMethods:
+              - GET
+              - POST
+              - PUT
+              - DELETE
+            allowedHeaders: "*"
+            allowCredentials: true
